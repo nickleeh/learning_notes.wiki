@@ -16,9 +16,39 @@ chcp 850
 ** Get command
 get-command git | select definintion
 
-Tree command:
 
-    tree -v  #Sort files alphanumerically by version.
+## Get PowerShell Version
+
+    PS C:\Users\Nick> Get-Host                                             
+                                                                       
+                                                                       
+    Name             : ConsoleHost                                         
+    Version          : 2.0                                                 
+    InstanceId       : 9e8d79ae-8887-4fd6-a943-e653258c3a9f                
+    UI               : System.Management.Automation.Internal.Host.Internal 
+                       HostUserInterface                                   
+    CurrentCulture   : zh-CN                                               
+    CurrentUICulture : zh-CN                                               
+    PrivateData      : Microsoft.PowerShell.ConsoleHost+ConsoleColorProxy  
+    IsRunspacePushed : False                                               
+    Runspace         : System.Management.Automation.Runspaces.LocalRunspac 
+                       e                                                   
+
+Precisisely                                                                 
+                                                                       
+    PS C:\Users\Nick> $PSVersionTable.PSVersion                            
+                                                                       
+    Major  Minor  Build  Revision                                          
+    -----  -----  -----  --------                                          
+    2      0      -1     -1                                                
+
+
+
+
+
+# Tree command:
+
+    tree -v  # Sort files alphanumerically by version.
 
 * Add application to autostart:
 
@@ -84,3 +114,4 @@ Start VLC with proxy:
 #+BEGIN_SRC 
 VLC.exe --http-proxy=myusername:mypassword@SERVERNAME:8080
 #+END_SRC
+
