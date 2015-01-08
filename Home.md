@@ -4,4 +4,6 @@ Welcome to the learning_notes wiki!
 
 # Linux
 
-# Programming
+# Programming Languages
+
+## Go
