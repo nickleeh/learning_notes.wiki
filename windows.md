@@ -1,14 +1,14 @@
 
 # PowerShell
-** Allow run script
+## Allow run script
 set-executionpolicy remotesigned
-** Change font
+## Change font
     
     chcp 850
 
 (defaut 936 for chinese)
 
-** Get command
+## Get command
 get-command git | select definintion
 
 
@@ -45,7 +45,7 @@ Precisisely
 
     tree -v  # Sort files alphanumerically by version.
 
-* Add application to autostart:
+# Add application to autostart:
 
 How do I put my hotkeys and hotstrings into effect automatically every time I start my PC?
 
@@ -57,7 +57,7 @@ choose "Explore All Users". Navigate to the Startup folder inside the
 Programs folder. From the menu bar, choose Edit -> Paste Shortcut. The
 shortcut to the script should now be in the Startup folder.
 
-** SSH
+## SSH
 
 Fix "Could not open a connection to your authentication agent." when using ssh-add
 
@@ -90,10 +90,16 @@ Hope it helps.
 
 https://coderwall.com/p/rdi_wq/fix-could-not-open-a-connection-to-your-authentication-agent-when-using-ssh-add
 
-* Remap key
+# Remap key
+
 KeyTweak
 
-* The Best Windows Software
+# Terminal Emulator
+
+    ConEmu
+
+# The Best Windows Software
+
  - 7-zip :: Kurt Schwehr has an excellent set of videos up on YouTube
             that describe the use of Python as a research tool. These
             were made as part of a course at the University of New
@@ -103,13 +109,14 @@ KeyTweak
  - top100files
  - TreeSizeFree
  - dupeGuru
-* Top useful site
+
+# Top useful site
  - lifehacker
  - howtogeek
  - makeuseof
 
 
-* VLC
+# VLC
 Start VLC with proxy:
     
     VLC.exe --http-proxy=myusername:mypassword@SERVERNAME:8080
