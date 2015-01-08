@@ -1,15 +1,10 @@
-#+SETUPFILE: org-html-themes/setup/bigblow-pirilampo.setup
 
-* PowerShell
+# PowerShell
 ** Allow run script
 set-executionpolicy remotesigned
 ** Change font
-ÐÞ¸ÄcmdÄ¬ÈÏµÄ±àÂë
-         ÔÚcmdÀïÃæÔËÐÐ
-[html] view plaincopy
-#+BEGIN_SRC 
-chcp 850  
-#+END_SRC
+    
+    chcp 850
 
 (defaut 936 for chinese)
 
@@ -53,6 +48,7 @@ Precisisely
 * Add application to autostart:
 
 How do I put my hotkeys and hotstrings into effect automatically every time I start my PC?
+
 There is a folder in the Start Menu called Startup.  If you put a shortcut to your script in that folder, the script will launch automatically every time you start your PC. To create a shortcut:
 
 Find the script file, select it, and press Control-C. Right-click the
@@ -60,6 +56,7 @@ Start button (typically at the lower left corner of the screen) and
 choose "Explore All Users". Navigate to the Startup folder inside the
 Programs folder. From the menu bar, choose Edit -> Paste Shortcut. The
 shortcut to the script should now be in the Startup folder.
+
 ** SSH
 
 Fix "Could not open a connection to your authentication agent." when using ssh-add
@@ -72,6 +69,7 @@ ssh-agent
 ssh 
 shell 
  on May 6, 2013
+
 If you're trying to add identities to the authentication agent using ssh-add you might get the following error:
 
 Could not open a connection to your authentication agent.
@@ -86,12 +84,15 @@ SSH_AGENT_PID=13990; export SSH_AGENT_PID;
 echo Agent pid 13990;
 now if you evaluate the command output in your shell, the variable will be set:
 
-eval $(ssh-agent)
+    eval $(ssh-agent)
+
 Hope it helps.
 
 https://coderwall.com/p/rdi_wq/fix-could-not-open-a-connection-to-your-authentication-agent-when-using-ssh-add
+
 * Remap key
 KeyTweak
+
 * The Best Windows Software
  - 7-zip :: Kurt Schwehr has an excellent set of videos up on YouTube
             that describe the use of Python as a research tool. These
@@ -110,8 +111,7 @@ KeyTweak
 
 * VLC
 Start VLC with proxy:
+    
+    VLC.exe --http-proxy=myusername:mypassword@SERVERNAME:8080
 
-#+BEGIN_SRC 
-VLC.exe --http-proxy=myusername:mypassword@SERVERNAME:8080
-#+END_SRC
 
