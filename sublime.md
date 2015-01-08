@@ -2,7 +2,7 @@
 Perfect Workflow in Sublime Text 2
 
 + 1-Hello.mov @done (2015-01-08 16:38)
-+ 2-Installation-and-Base-Settings.mov @done (2015-01-08 16:45)|-- 1-Hello.mov
++ 2-Installation-and-Base-Settings.mov @done (2015-01-08 16:45)
 - 3-Services-and-Open-From-Terminal.mov
 - 4-Multiple-Cursors-and-Incremental-Search.mov
 - 4CF9E530EC668FA66DA1EAA8A94EF71CCE174429.torrent
@@ -38,3 +38,16 @@ Perfect Workflow in Sublime Text 2
 - Supplementary-LiveReload.mov
 
 0 directories, 35 files
+
+
+### Solar System Exploration, 1950s – 1960s
+
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+- [ ] Saturn
+- [ ] Uranus
+- [ ] Neptune
+- [ ] Comet Haley
