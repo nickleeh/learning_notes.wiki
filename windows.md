@@ -100,12 +100,7 @@ KeyTweak
 
 # The Best Windows Software
 
- - 7-zip :: Kurt Schwehr has an excellent set of videos up on YouTube
-            that describe the use of Python as a research tool. These
-            were made as part of a course at the University of New
-            Hampshire. The topics covered go beyond IPython, and it’s
-            a very cohesive set of lectures around the kinds of
-            workflows that IPython was built for.
+ - 7-zip
  - top100files
  - TreeSizeFree
  - dupeGuru
