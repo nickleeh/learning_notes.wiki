@@ -3,17 +3,16 @@
 
 - [x] 1-Hello.mov @done (2015-01-08 16:38)
 - [x] 2-Installation-and-Base-Settings.mov @done (2015-01-08 16:45)
-- [ ] 3-Services-and-Open-From-Terminal.mov
-- [ ] 4-Multiple-Cursors-and-Incremental-Search.mov
-- [ ] 4CF9E530EC668FA66DA1EAA8A94EF71CCE174429.torrent
-- [ ] 5-The-Command-Palette.mov
-- [ ] 6-Instant-File-Changing.mov
-- [ ] 7-Symbols.mov
-- [ ] 8-Key-Bindings.mov
-- [ ] 9-Installing-Plugins-Without-Package-Control.mov
-- [ ] 10-Package-Control.mov
-- [ ] 11-Your-First-Snippet.mov
-- [ ] 12-Adding-Snippets-Through-Package-Control.mov
+- [x] 3-Services-and-Open-From-Terminal.mov @done (2015-01-08 21:11)
+- [x] 4-Multiple-Cursors-and-Incremental-Search.mov @done (2015-01-08 21:23)
+- [x] 5-The-Command-Palette.mov @done (2015-01-08 22:36)
+- [x] 6-Instant-File-Changing.mov @done (2015-01-09 09:29)
+- [x] 7-Symbols.mov @done (2015-01-09 09:34)
+- [x] 8-Key-Bindings.mov @done (2015-01-09 09:37)
+- [x] 9-Installing-Plugins-Without-Package-Control.mov @done (2015-01-09 09:54)
+- [x] 10-Package-Control.mov @done (2015-01-09 10:11)
+- [x] 11-Your-First-Snippet.mov @done (2015-01-09 10:23)
+- [x] 12-Adding-Snippets-Through-Package-Control.mov @done (2015-01-09 10:28)
 - [ ] 13-Easier-Testing-With-Snippets.mov
 - [ ] 14-Zen-Coding.mov
 - [ ] 15-Emmet.mov
@@ -37,7 +36,7 @@
 - [ ] 33-See-Ya.mov
 - [ ] Supplementary-LiveReload.mov
 
-0 directories, 35 files
+0 directories, 34 files
 
 
 
