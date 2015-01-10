@@ -24,17 +24,17 @@
 - [x] 21-Sexy-Code-Snippet-Management-With-Gists.mov @done (2015-01-10 09:18)
 - [x] 22-DocBlockr.mov @done (2015-01-10 09:59)
 - [x] 23-Pretty-Task-Management.mov @done (2015-01-10 10:05)
-- [ ] 24-HTTP-Requests-Within-Sublime.mov
-- [ ] 25-Regular-Expressions-in-Sublime.mov
-- [ ] 26-Vintage-Mode.mov
-- [ ] 27-Quicker-Stylesheet-References.mov
-- [ ] 28-Joining-Lines.mov
-- [ ] 29-Sublime-and-Markdown-With-Marked.mov
-- [ ] 30-All-About-Projects.mov
-- [ ] 31-Configuring-and-Mastering-Split-Windows.mov
-- [ ] 32-Custom-Builds.mov
-- [ ] 33-See-Ya.mov
-- [ ] Supplementary-LiveReload.mov
+- [x] 24-HTTP-Requests-Within-Sublime.mov @done (2015-01-10 11:12)## # ## ## 
+- [x] 25-Regular-Expressions-in-Sublime.mov @done (2015-01-10 11:19)
+- [x] 26-Vintage-Mode.mov @done (2015-01-10 12:00)
+- [x] 27-Quicker-Stylesheet-References.mov @done (2015-01-10 13:16)
+- [x] 28-Joining-Lines.mov @done (2015-01-10 13:21)
+- [x] 29-Sublime-and-Markdown-With-Marked.mov @done (2015-01-10 13:24)
+- [x] 30-All-About-Projects.mov @done (2015-01-10 13:33)
+- [x] 31-Configuring-and-Mastering-Split-Windows.mov @done (2015-01-10 13:43)
+- [x] 32-Custom-Builds.mov @done (2015-01-10 13:55)
+- [x] 33-See-Ya.mov @done (2015-01-10 13:55)
+- [x] Supplementary-LiveReload.mov @done (2015-01-10 14:00)
 
 0 directories, 34 files
 
