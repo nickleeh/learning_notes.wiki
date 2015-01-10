@@ -124,4 +124,5 @@ Start VLC with proxy:
     
     VLC.exe --http-proxy=myusername:mypassword@SERVERNAME:8080
 
-
+# Chocolatey package management
+    cup all #upgrade all installed packages.
