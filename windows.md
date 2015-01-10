@@ -3,7 +3,7 @@
 ## Allow run script
 set-executionpolicy remotesigned
 ## Change font
-    
+   
     chcp 850
 
 (defaut 936 for chinese)
@@ -39,6 +39,9 @@ Precisisely
 
 
 
+## find 10 largest files in a folder
+
+    gci . -r | sort Length -desc | select fullname -f 10
 
 
 # Tree command:
