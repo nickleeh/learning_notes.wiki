@@ -43,6 +43,11 @@ Precisisely
 
     gci . -r | sort Length -desc | select fullname -f 10
 
+with size information
+
+    Get-ChildItem -recurse | Sort-Object length -descending 
+        | select-object -first 10 
+        | ft name, @{Label='SizeMB'; Expression={"{0:N0}" -f ($_.Length/1MB)}} -wrap -auto
 
 # Tree command:
 
