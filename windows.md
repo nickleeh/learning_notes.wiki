@@ -49,6 +49,41 @@ with size information
         | select-object -first 10 
         | ft name, @{Label='SizeMB'; Expression={"{0:N0}" -f ($_.Length/1MB)}} -wrap -auto
 
+
+## background jobs
+
+
+    PS d:\> Start-job {godoc -http=:8080}
+
+    Id     Name            PSJobTypeName   State         HasMoreData     Location             Command
+    --     ----            -------------   -----         -----------     --------             -------
+    3      Job3            BackgroundJob   Running       True            localhost            godoc -http=:8080
+
+
+    PS d:\> job
+
+    Id     Name            PSJobTypeName   State         HasMoreData     Location             Command
+    --     ----            -------------   -----         -----------     --------             -------
+    1      Job1            BackgroundJob   Running       True            localhost            godoc -http=:8080
+
+
+PS d:\>
+
+
+    PS d:\> Stop-Job -id 1
+    PS d:\> job
+
+    Id     Name            PSJobTypeName   State         HasMoreData     Location             Command
+    --     ----            -------------   -----         -----------     --------             -------
+    1      Job1            BackgroundJob   Stopped       False           localhost            godoc -http=:8080
+
+## Get MD5/SHA1
+    Get-FileHash <filepath> -Algorithm MD5
+
+
+
+
+
 # Tree command:
 
     tree -v  # Sort files alphanumerically by version.
