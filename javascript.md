@@ -6,16 +6,16 @@ Lynda. JavaScript for Web Designers> tree -v
 - [x] 144203_00_03_XR15_exfiles.mp4 @done (2015-01-14 10:56)
 - [x] 144203_00_04_XR15_iestinks.mp4 @done (2015-01-14 10:56)
 ### 1. JavaScript in Use
-- [ ] 144203_01_01_XR15_whatis.mp4
-- [ ] 144203_01_02_XR15_live.mp4
-- [ ] 144203_01_03_XR15_anti.mp4
+- [x] 144203_01_01_XR15_whatis.mp4 @done (2015-01-14 11:04)
+- [x] 144203_01_02_XR15_live.mp4 @done (2015-01-14 11:04)
+- [x] 144203_01_03_XR15_anti.mp4 @done (2015-01-14 11:04)
 ### 2. Writing and Debugging
-- [ ] 144203_02_01_XR15_editors.mp4
-- [ ] 144203_02_02_XR15_inspectors.mp4
-- [ ] 144203_02_03_XR15_console.mp4
-- [ ] 144203_02_04_XR15_help.mp4
-- [ ] 144203_02_05_XR15_jargon.mp4
-- [ ] 144203_02_06_XR15_dom.mp4
+- [x] 144203_02_01_XR15_editors.mp4 @done (2015-01-14 11:33)
+- [x] 144203_02_02_XR15_inspectors.mp4 @done (2015-01-14 11:33)
+- [x] 144203_02_03_XR15_console.mp4 @done (2015-01-14 11:33)
+- [x] 144203_02_04_XR15_help.mp4 @done (2015-01-14 11:33)
+- [x] 144203_02_05_XR15_jargon.mp4 @done (2015-01-14 11:33)
+- [x] 144203_02_06_XR15_dom.mp4 @done (2015-01-14 11:33)
 ### 3. Using JavaScript with HTML Forms
 - [ ] 144203_03_01_XR15_start.mp4
 - [ ] 144203_03_02_XR15_text.mp4
