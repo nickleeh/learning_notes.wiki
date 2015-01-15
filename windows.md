@@ -1,6 +1,7 @@
 
 # PowerShell
 ## Allow run script
+
 set-executionpolicy remotesigned
 ## Change font
    
@@ -9,6 +10,7 @@ set-executionpolicy remotesigned
 (defaut 936 for chinese)
 
 ## Get command
+
 get-command git | select definintion
 
 
@@ -85,7 +87,6 @@ PS d:\>
 
 
 # Tree command:
-
     tree -v  # Sort files alphanumerically by version.
 
 # Add application to autostart:
@@ -153,7 +154,6 @@ KeyTweak
  - howtogeek
  - makeuseof
 
-
 # VLC
 Start VLC with proxy:
     
@@ -161,3 +161,14 @@ Start VLC with proxy:
 
 # Chocolatey package management
     cup all #upgrade all installed packages.
+
+# Sublime Text
+sublimetext2 插件 PlainTasks 任务图标（Unicode字符）显示不正常的解决办法
+
+安装后图标不正常： 打开
+    
+    “Preferences/PackageSettings/PlainTasks/Settings-User”
+    
+加入设置： 
+
+    { "font_options":["subpixel_antialias","no_round","directwrite"]}
